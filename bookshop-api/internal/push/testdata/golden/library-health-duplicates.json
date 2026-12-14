@@ -1,0 +1,38 @@
+{
+  "payload": {
+    "archives": {
+      "count": 0,
+      "encryptedEntries": 0,
+      "items": [],
+      "skippedEntries": 0,
+      "unreadable": 0
+    },
+    "bookCount": 4,
+    "duplicates": {
+      "candidateBooks": 0,
+      "candidateGroups": 0,
+      "hiddenBooks": 0
+    },
+    "fileCount": 4,
+    "filesByFormat": {
+      "EPUB": 4
+    },
+    "libraryId": 1,
+    "paths": [
+      {
+        "exists": true,
+        "path": "fiction",
+        "readable": true,
+        "writable": true
+      }
+    ],
+    "reachable": true,
+    "watch": {
+      "enabled": false,
+      "fallbackReason": null,
+      "mechanism": "OFF",
+      "mode": "AUTO"
+    }
+  },
+  "topic": "/queue/library-health"
+}

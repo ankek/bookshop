@@ -1,0 +1,8 @@
+{
+  "code": "COVER_FETCH_FAILED",
+  "details": null,
+  "message": "The cover could not be fetched",
+  "path": "/api/v1/books/1/cover/fetch",
+  "status": 502,
+  "timestamp": "<timestamp>"
+}

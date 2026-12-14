@@ -1,0 +1,88 @@
+{
+  "content": [
+    {
+      "addedAt": "<addedAt>",
+      "deleted": false,
+      "files": [
+        {
+          "archiveEntryPath": null,
+          "drmProtected": false,
+          "fileName": "Children.epub",
+          "fileSubPath": "Children.epub",
+          "fileType": "EPUB",
+          "id": 1,
+          "primary": true,
+          "sizeBytes": 716
+        }
+      ],
+      "hiddenCopyCount": 0,
+      "id": 1,
+      "libraryId": 1,
+      "metadata": {
+        "allLocked": false,
+        "authors": [
+          "Frank Herbert"
+        ],
+        "authorsLocked": false,
+        "categories": [],
+        "categoriesLocked": false,
+        "coverLocked": false,
+        "coverUpdatedAt": null,
+        "description": null,
+        "descriptionLocked": false,
+        "externalIds": {},
+        "fieldSources": {
+          "authors": "EMBEDDED",
+          "categories": null,
+          "cover": null,
+          "description": null,
+          "isbn": null,
+          "language": "EMBEDDED",
+          "pageCount": null,
+          "publishedDate": null,
+          "publisher": null,
+          "series": null,
+          "subtitle": null,
+          "tags": null,
+          "title": "EMBEDDED"
+        },
+        "isbn10": null,
+        "isbn13": null,
+        "isbnLocked": false,
+        "language": "en",
+        "languageLocked": false,
+        "metadataMatchScore": null,
+        "pageCount": null,
+        "pageCountLocked": false,
+        "publishedDate": null,
+        "publishedDateLocked": false,
+        "publisher": null,
+        "publisherLocked": false,
+        "seriesLocked": false,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "subtitleLocked": false,
+        "tags": [],
+        "tagsLocked": false,
+        "title": "Children of Dune",
+        "titleLocked": false
+      },
+      "readStatus": "READING"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 1,
+  "size": 20,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "totalElements": 1,
+  "totalPages": 1
+}

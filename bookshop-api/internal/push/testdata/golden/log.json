@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "lines": [
+      {
+        "attrs": {
+          "books": 2,
+          "libraryId": 1
+        },
+        "level": "INFO",
+        "msg": "scan finished",
+        "time": "2026-01-02T03:04:05.678Z"
+      },
+      {
+        "level": "WARN",
+        "msg": "no attrs",
+        "time": "2026-01-02T03:04:06.000Z"
+      }
+    ]
+  },
+  "topic": "/queue/log"
+}

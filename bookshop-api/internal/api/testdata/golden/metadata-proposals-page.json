@@ -1,0 +1,77 @@
+{
+  "content": [
+    {
+      "bookId": 1,
+      "coverUrl": null,
+      "createdAt": "<createdAt>",
+      "expiresAt": "<expiresAt>",
+      "externalId": "OL1M",
+      "fields": [
+        {
+          "current": null,
+          "currentSource": null,
+          "field": "publisher",
+          "proposed": "Alpha House"
+        }
+      ],
+      "id": 1,
+      "matchScore": 90,
+      "provider": "openlibrary",
+      "taskId": null,
+      "title": "Refresh One"
+    },
+    {
+      "bookId": 2,
+      "coverUrl": null,
+      "createdAt": "<createdAt>",
+      "expiresAt": "<expiresAt>",
+      "externalId": "OL2M",
+      "fields": [
+        {
+          "current": null,
+          "currentSource": null,
+          "field": "publisher",
+          "proposed": "Beta House"
+        }
+      ],
+      "id": 2,
+      "matchScore": 75,
+      "provider": "openlibrary",
+      "taskId": null,
+      "title": "Refresh Three"
+    },
+    {
+      "bookId": 3,
+      "coverUrl": null,
+      "createdAt": "<createdAt>",
+      "expiresAt": "<expiresAt>",
+      "externalId": "OL3M",
+      "fields": [
+        {
+          "current": null,
+          "currentSource": null,
+          "field": "publisher",
+          "proposed": "Gamma House"
+        }
+      ],
+      "id": 3,
+      "matchScore": 60,
+      "provider": "openlibrary",
+      "taskId": null,
+      "title": "Refresh Two"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 3,
+  "size": 20,
+  "sort": {
+    "empty": false,
+    "sorted": true,
+    "unsorted": false
+  },
+  "totalElements": 3,
+  "totalPages": 1
+}

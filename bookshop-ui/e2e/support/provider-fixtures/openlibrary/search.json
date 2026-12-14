@@ -1,0 +1,52 @@
+{
+  "numFound": 3,
+  "start": 0,
+  "docs": [
+    {
+      "key": "/works/OL900001W",
+      "title": "Test Comic One",
+      "author_name": [
+        "Fixture Author"
+      ],
+      "first_publish_year": 2011,
+      "language": [
+        "eng"
+      ],
+      "subject": [
+        "Comics"
+      ]
+    },
+    {
+      "key": "/works/OL900002W",
+      "title": "Moonlit Harbor",
+      "subtitle": "A Tidewater Story",
+      "author_name": [
+        "Wanda Author"
+      ],
+      "first_publish_year": 1990,
+      "language": [
+        "eng"
+      ],
+      "subject": [
+        "Fiction"
+      ],
+      "number_of_pages_median": 300
+    },
+    {
+      "key": "/works/OL900003W",
+      "title": "Quiet Orchard Lane",
+      "subtitle": "An Orchard Tale",
+      "author_name": [
+        "Wanda Author"
+      ],
+      "first_publish_year": 1991,
+      "language": [
+        "eng"
+      ],
+      "subject": [
+        "Fiction"
+      ],
+      "number_of_pages_median": 220
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "books#volume",
+  "id": "cOVR1aAAQBAJ",
+  "volumeInfo": {
+    "title": "Cover Fixture",
+    "imageLinks": {
+      "thumbnail": "{{COVER_BASE}}/books/content?id=cOVR1aAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    }
+  }
+}

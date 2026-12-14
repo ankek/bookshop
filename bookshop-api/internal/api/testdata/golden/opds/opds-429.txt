@@ -1,0 +1,5 @@
+429 Too Many Requests
+Content-Type: text/plain; charset=utf-8
+Retry-After: 60
+
+Too Many Requests

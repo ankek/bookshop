@@ -1,0 +1,2 @@
+go test fuzz v1
+[]byte("<FictionBook>0<description>0<title-info>0<coverpage><image href=\" cover.png\"/></coverpage>0</title-info>0</description>0<binary id=\"cover.png\">00</binary>")

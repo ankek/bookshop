@@ -1,0 +1,14 @@
+{
+  "code": "VALIDATION_FAILED",
+  "details": [
+    "metadata.providers[0].id: unknown provider \"goodreads\"",
+    "metadata.providers.openlibrary.rateLimitPerSec must be between 0.1 and 10",
+    "metadata.fieldPriority.title: duplicate provider \"openlibrary\"",
+    "metadata.autoApplyThreshold must be between 50 and 100",
+    "metadata.defaultReplaceMode must be FILL_GAPS or OVERWRITE"
+  ],
+  "message": "Invalid settings",
+  "path": "/api/v1/settings",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

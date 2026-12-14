@@ -1,0 +1,6 @@
+{
+  "payload": {
+    "expiresIn": 3600
+  },
+  "topic": "/control/authenticated"
+}

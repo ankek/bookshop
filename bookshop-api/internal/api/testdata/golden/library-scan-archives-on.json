@@ -1,0 +1,27 @@
+{
+  "allowedFormats": [
+    "EPUB",
+    "PDF",
+    "CBX"
+  ],
+  "bookCount": 0,
+  "createdAt": "<createdAt>",
+  "fileNamingPattern": null,
+  "formatPriority": [
+    "EPUB",
+    "PDF"
+  ],
+  "id": 1,
+  "name": "Zips",
+  "organizationMode": "AUTO_DETECT",
+  "paths": [
+    {
+      "id": 1,
+      "path": "."
+    }
+  ],
+  "pollIntervalSeconds": 300,
+  "scanArchives": true,
+  "watch": false,
+  "watchMode": "AUTO"
+}

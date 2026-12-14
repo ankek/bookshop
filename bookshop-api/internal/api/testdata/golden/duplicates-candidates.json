@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "confidence": "HIGH",
+      "hiddenCount": 0,
+      "id": "<generated-id>",
+      "keeperDeleted": false,
+      "keeperId": null,
+      "members": [
+        {
+          "archiveName": null,
+          "authors": [
+            "Frank Herbert"
+          ],
+          "bookId": 1,
+          "coverUrl": null,
+          "differentIsbn": false,
+          "drm": false,
+          "fileType": "EPUB",
+          "hidden": false,
+          "inArchive": false,
+          "isbn13": null,
+          "language": null,
+          "readStatusCount": 0,
+          "reasons": [
+            "TITLE_AUTHORS"
+          ],
+          "seriesNumber": null,
+          "sizeBytes": 100,
+          "title": "Dune"
+        },
+        {
+          "archiveName": null,
+          "authors": [
+            "Frank Herbert"
+          ],
+          "bookId": 2,
+          "coverUrl": null,
+          "differentIsbn": false,
+          "drm": false,
+          "fileType": "EPUB",
+          "hidden": false,
+          "inArchive": false,
+          "isbn13": null,
+          "language": null,
+          "readStatusCount": 0,
+          "reasons": [
+            "TITLE_AUTHORS"
+          ],
+          "seriesNumber": null,
+          "sizeBytes": 100,
+          "title": "Dune"
+        }
+      ],
+      "suggestedKeeperId": 1
+    }
+  ],
+  "page": 0,
+  "size": 25,
+  "total": 1
+}

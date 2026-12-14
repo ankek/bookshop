@@ -1,0 +1,65 @@
+{
+  "payload": {
+    "books": [
+      {
+        "addedAt": "0001-01-01T00:00:00Z",
+        "deleted": false,
+        "files": [],
+        "hiddenCopyCount": 0,
+        "id": 7,
+        "libraryId": 1,
+        "metadata": {
+          "allLocked": false,
+          "authors": null,
+          "authorsLocked": false,
+          "categories": null,
+          "categoriesLocked": false,
+          "coverLocked": false,
+          "coverUpdatedAt": null,
+          "description": null,
+          "descriptionLocked": false,
+          "externalIds": null,
+          "fieldSources": {
+            "authors": null,
+            "categories": null,
+            "cover": null,
+            "description": null,
+            "isbn": null,
+            "language": null,
+            "pageCount": null,
+            "publishedDate": null,
+            "publisher": null,
+            "series": null,
+            "subtitle": null,
+            "tags": null,
+            "title": null
+          },
+          "isbn10": null,
+          "isbn13": null,
+          "isbnLocked": false,
+          "language": null,
+          "languageLocked": false,
+          "metadataMatchScore": null,
+          "pageCount": null,
+          "pageCountLocked": false,
+          "publishedDate": null,
+          "publishedDateLocked": false,
+          "publisher": null,
+          "publisherLocked": false,
+          "seriesLocked": false,
+          "seriesName": null,
+          "seriesNumber": null,
+          "seriesTotal": null,
+          "subtitle": null,
+          "subtitleLocked": false,
+          "tags": null,
+          "tagsLocked": false,
+          "title": "",
+          "titleLocked": false
+        },
+        "readStatus": ""
+      }
+    ]
+  },
+  "topic": "/queue/book-add"
+}

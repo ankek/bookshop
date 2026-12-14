@@ -1,0 +1,39 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hbT1kQAAQBAJ",
+      "etag": "qPZ3lW0xYcE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hbT1kQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Hobbit",
+        "subtitle": "Or, There and Back Again",
+        "authors": ["J. R. R. Tolkien"],
+        "publisher": "Houghton Mifflin Harcourt",
+        "publishedDate": "2012-09-18",
+        "description": "<p>A <b>reluctant</b> hobbit is swept into a quest&nbsp;for treasure.</p><p>Fixture excerpt &amp; test text.<br>Second line.</p>",
+        "industryIdentifiers": [
+          {"type": "ISBN_10", "identifier": "054792822X"},
+          {"type": "ISBN_13", "identifier": "9780547928227"}
+        ],
+        "readingModes": {"text": true, "image": false},
+        "pageCount": 300,
+        "printType": "BOOK",
+        "categories": ["Juvenile Fiction / Fantasy & Magic"],
+        "maturityRating": "NOT_MATURE",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hbT1kQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hbT1kQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=hbT1kQAAQBAJ&printsec=frontcover&dq=isbn:9780547928227&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=hbT1kQAAQBAJ&dq=isbn:9780547928227&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Hobbit.html?hl=&id=hbT1kQAAQBAJ"
+      },
+      "saleInfo": {"country": "US", "saleability": "NOT_FOR_SALE", "isEbook": false},
+      "accessInfo": {"country": "US", "viewability": "PARTIAL", "embeddable": true, "publicDomain": false}
+    }
+  ]
+}

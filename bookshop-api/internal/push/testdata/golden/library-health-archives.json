@@ -1,0 +1,51 @@
+{
+  "payload": {
+    "archives": {
+      "count": 3,
+      "encryptedEntries": 1,
+      "items": [
+        {
+          "encrypted": 0,
+          "errorCode": "CORRUPT",
+          "skipped": 0,
+          "status": "UNREADABLE",
+          "subPath": "bad.zip"
+        },
+        {
+          "encrypted": 1,
+          "errorCode": null,
+          "skipped": 2,
+          "status": "OK",
+          "subPath": "mixed.zip"
+        }
+      ],
+      "skippedEntries": 2,
+      "unreadable": 1
+    },
+    "bookCount": 0,
+    "duplicates": {
+      "candidateBooks": 0,
+      "candidateGroups": 0,
+      "hiddenBooks": 0
+    },
+    "fileCount": 0,
+    "filesByFormat": {},
+    "libraryId": 1,
+    "paths": [
+      {
+        "exists": true,
+        "path": ".",
+        "readable": true,
+        "writable": true
+      }
+    ],
+    "reachable": true,
+    "watch": {
+      "enabled": false,
+      "fallbackReason": null,
+      "mechanism": "OFF",
+      "mode": "AUTO"
+    }
+  },
+  "topic": "/queue/library-health"
+}

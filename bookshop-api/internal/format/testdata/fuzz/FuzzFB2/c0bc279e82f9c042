@@ -1,0 +1,2 @@
+go test fuzz v1
+[]byte("<?xml encoding=\"windows-1251\"?><FictionBook aaaa=\"\"><description><aaaa0000aa><genre></genre><author><first-name>\xed</first-name><last-name>\xe2</last-name></author><book-title>\xe0</book-title><lang></lang></aaaaa0aaaa>")

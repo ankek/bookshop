@@ -1,0 +1,13 @@
+{
+  "key": "/books/OL900001M",
+  "type": {"key": "/type/edition"},
+  "title": "Test Comic One",
+  "publishers": ["Stub Press"],
+  "publish_date": "2011",
+  "number_of_pages": 64,
+  "isbn_10": ["0306406152"],
+  "isbn_13": ["9780306406157"],
+  "works": [{"key": "/works/OL900001W"}],
+  "authors": [{"key": "/authors/OL900001A"}],
+  "languages": [{"key": "/languages/eng"}]
+}

@@ -1,0 +1,73 @@
+# Local development scratch
+.dev/
+
+# Build output
+bookshop-api/bookshop
+bookshop-api/coverage.out
+
+# Web client
+bookshop-ui/node_modules/
+bookshop-ui/dist/
+bookshop-ui/.angular/
+# The Angular build cache also lands at the repo root when the CLI is invoked
+# from there (scripts/e2e.sh builds the client as part of the binary).
+.angular/
+
+# End-to-end run: the fixture library it writes, and its reports
+bookshop-ui/e2e/.tmp/
+bookshop-ui/test-results/
+bookshop-ui/playwright-report/
+bookshop-ui/blob-report/
+
+# Compose bind mounts from example-docker
+example-docker/library/
+example-docker/import/
+example-docker/data/
+example-docker/postgres/
+.env
+
+# The client build output is embedded at image build time. The directory is
+# tracked empty so `go build` works without the client stage; a binary built
+# that way serves the API alone.
+bookshop-api/internal/web/dist/*
+!bookshop-api/internal/web/dist/.gitkeep
+
+# --- Secrets & local environment -------------------------------------------
+# .env.example IS tracked (it is the template); real values never are.
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Personal Claude Code overrides. `.claude/settings.json` (team-wide) and
+# `.claude/settings.local.json.example` stay tracked.
+.claude/settings.local.json
+
+# --- Temporary working area -------------------------------------------------
+# Per CLAUDE.md: `.tmp/current/` is scratch space and must not be committed.
+.tmp/
+
+# --- OS noise ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor ----------------------------------------------------------------
+# `.vscode/settings.json` is intentionally shared; ignore only personal files.
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# --- Language / tooling artifacts ------------------------------------------
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log

@@ -1,0 +1,8 @@
+{
+  "code": "COVER_URL_FORBIDDEN",
+  "details": null,
+  "message": "That URL is not allowed",
+  "path": "/api/v1/books/1/cover/fetch",
+  "status": 422,
+  "timestamp": "<timestamp>"
+}

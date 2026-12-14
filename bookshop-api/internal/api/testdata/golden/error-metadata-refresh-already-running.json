@@ -1,0 +1,8 @@
+{
+  "code": "METADATA_REFRESH_ALREADY_RUNNING",
+  "details": null,
+  "message": "A metadata refresh is already running",
+  "path": "/api/v1/metadata/refresh",
+  "status": 409,
+  "timestamp": "<timestamp>"
+}

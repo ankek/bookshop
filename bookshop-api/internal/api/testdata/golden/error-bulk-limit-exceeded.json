@@ -1,0 +1,8 @@
+{
+  "code": "BULK_LIMIT_EXCEEDED",
+  "details": null,
+  "message": "At most 500 proposals can be applied per request",
+  "path": "/api/v1/metadata/proposals/apply",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

@@ -1,0 +1,17 @@
+{
+  "payload": {
+    "error": null,
+    "finishedAt": null,
+    "id": "task-1",
+    "libraryId": 1,
+    "progress": {
+      "currentFile": "Dune.epub",
+      "processed": 3,
+      "total": 10
+    },
+    "startedAt": "2026-01-02T03:04:05Z",
+    "status": "RUNNING",
+    "type": "LIBRARY_SCAN"
+  },
+  "topic": "/queue/task-progress"
+}

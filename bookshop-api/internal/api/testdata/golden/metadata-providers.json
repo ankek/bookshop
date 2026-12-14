@@ -1,0 +1,24 @@
+{
+  "providers": [
+    {
+      "circuit": "OPEN",
+      "enabled": true,
+      "failures24h": 1,
+      "id": "openlibrary",
+      "lastError": "rate_limited",
+      "lastErrorAt": "<lastErrorAt>",
+      "lastSuccessAt": null,
+      "requests24h": 1
+    },
+    {
+      "circuit": "CLOSED",
+      "enabled": true,
+      "failures24h": 0,
+      "id": "googlebooks",
+      "lastError": null,
+      "lastErrorAt": null,
+      "lastSuccessAt": "<lastSuccessAt>",
+      "requests24h": 1
+    }
+  ]
+}

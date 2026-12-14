@@ -1,0 +1,9 @@
+{
+  "key": "/works/OL453657W",
+  "type": {"key": "/type/work"},
+  "title": "The Colour of Magic",
+  "authors": [{"author": {"key": "/authors/OL25712A"}, "type": {"key": "/type/author_role"}}],
+  "description": {"type": "/type/text", "value": "The Color of Magic is Terry Pratchett's maiden voyage through the now-legendary land of Discworld."},
+  "subjects": ["Discworld (Imaginary place)", "Fiction", "Fantasy", "Rincewind", "Wizards", "Satire"],
+  "covers": [14647238]
+}

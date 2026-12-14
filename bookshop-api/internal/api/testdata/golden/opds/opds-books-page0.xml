@@ -1,0 +1,619 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=acquisition; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:books</id>
+  <title>All books</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds/books" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="up" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="next" href="/opds/books?page=1" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <link rel="last" href="/opds/books?page=1" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <opensearch:totalResults>51</opensearch:totalResults>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <entry>
+    <id>urn:bookshop:book:1</id>
+    <title>Paged Book 01</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/1/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/1/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/1/files/1/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:2</id>
+    <title>Paged Book 02</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/2/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/2/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/2/files/2/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:3</id>
+    <title>Paged Book 03</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/3/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/3/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/3/files/3/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:4</id>
+    <title>Paged Book 04</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/4/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/4/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/4/files/4/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:5</id>
+    <title>Paged Book 05</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/5/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/5/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/5/files/5/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:6</id>
+    <title>Paged Book 06</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/6/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/6/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/6/files/6/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:7</id>
+    <title>Paged Book 07</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/7/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/7/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/7/files/7/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:8</id>
+    <title>Paged Book 08</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/8/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/8/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/8/files/8/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:9</id>
+    <title>Paged Book 09</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/9/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/9/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/9/files/9/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:10</id>
+    <title>Paged Book 10</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/10/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/10/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/10/files/10/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:11</id>
+    <title>Paged Book 11</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/11/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/11/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/11/files/11/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:12</id>
+    <title>Paged Book 12</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/12/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/12/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/12/files/12/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:13</id>
+    <title>Paged Book 13</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/13/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/13/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/13/files/13/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:14</id>
+    <title>Paged Book 14</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/14/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/14/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/14/files/14/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:15</id>
+    <title>Paged Book 15</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/15/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/15/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/15/files/15/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:16</id>
+    <title>Paged Book 16</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/16/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/16/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/16/files/16/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:17</id>
+    <title>Paged Book 17</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/17/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/17/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/17/files/17/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:18</id>
+    <title>Paged Book 18</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/18/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/18/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/18/files/18/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:19</id>
+    <title>Paged Book 19</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/19/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/19/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/19/files/19/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:20</id>
+    <title>Paged Book 20</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/20/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/20/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/20/files/20/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:21</id>
+    <title>Paged Book 21</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/21/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/21/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/21/files/21/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:22</id>
+    <title>Paged Book 22</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/22/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/22/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/22/files/22/download" type="application/epub+zip" title="EPUB" length="998"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:23</id>
+    <title>Paged Book 23</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/23/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/23/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/23/files/23/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:24</id>
+    <title>Paged Book 24</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/24/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/24/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/24/files/24/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:25</id>
+    <title>Paged Book 25</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/25/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/25/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/25/files/25/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:26</id>
+    <title>Paged Book 26</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/26/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/26/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/26/files/26/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:27</id>
+    <title>Paged Book 27</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/27/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/27/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/27/files/27/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:28</id>
+    <title>Paged Book 28</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/28/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/28/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/28/files/28/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:29</id>
+    <title>Paged Book 29</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/29/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/29/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/29/files/29/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:30</id>
+    <title>Paged Book 30</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/30/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/30/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/30/files/30/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:31</id>
+    <title>Paged Book 31</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/31/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/31/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/31/files/31/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:32</id>
+    <title>Paged Book 32</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/32/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/32/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/32/files/32/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:33</id>
+    <title>Paged Book 33</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/33/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/33/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/33/files/33/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:34</id>
+    <title>Paged Book 34</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/34/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/34/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/34/files/34/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:35</id>
+    <title>Paged Book 35</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/35/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/35/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/35/files/35/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:36</id>
+    <title>Paged Book 36</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/36/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/36/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/36/files/36/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:37</id>
+    <title>Paged Book 37</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/37/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/37/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/37/files/37/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:38</id>
+    <title>Paged Book 38</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/38/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/38/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/38/files/38/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:39</id>
+    <title>Paged Book 39</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/39/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/39/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/39/files/39/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:40</id>
+    <title>Paged Book 40</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/40/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/40/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/40/files/40/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:41</id>
+    <title>Paged Book 41</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/41/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/41/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/41/files/41/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:42</id>
+    <title>Paged Book 42</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/42/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/42/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/42/files/42/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:43</id>
+    <title>Paged Book 43</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/43/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/43/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/43/files/43/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:44</id>
+    <title>Paged Book 44</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/44/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/44/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/44/files/44/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:45</id>
+    <title>Paged Book 45</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/45/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/45/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/45/files/45/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:46</id>
+    <title>Paged Book 46</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/46/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/46/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/46/files/46/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:47</id>
+    <title>Paged Book 47</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/47/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/47/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/47/files/47/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:48</id>
+    <title>Paged Book 48</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/48/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/48/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/48/files/48/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:49</id>
+    <title>Paged Book 49</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/49/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/49/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/49/files/49/download" type="application/epub+zip" title="EPUB" length="1000"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:50</id>
+    <title>Paged Book 50</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Paged Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/50/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/50/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/50/files/50/download" type="application/epub+zip" title="EPUB" length="999"></link>
+  </entry>
+</feed>

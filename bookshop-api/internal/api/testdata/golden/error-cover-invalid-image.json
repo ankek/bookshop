@@ -1,0 +1,8 @@
+{
+  "code": "COVER_INVALID_IMAGE",
+  "details": null,
+  "message": "Not a valid JPEG, PNG or WebP image within the size limits",
+  "path": "/api/v1/books/1/cover",
+  "status": 422,
+  "timestamp": "<timestamp>"
+}

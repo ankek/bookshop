@@ -1,0 +1,8 @@
+{
+  "code": "ARCHIVE_ENTRY_NOT_DELETABLE",
+  "details": null,
+  "message": "Books inside a zip archive cannot be deleted from disk",
+  "path": "/api/v1/books/1",
+  "status": 409,
+  "timestamp": "<timestamp>"
+}

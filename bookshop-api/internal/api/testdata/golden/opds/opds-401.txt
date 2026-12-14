@@ -1,0 +1,5 @@
+401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+WWW-Authenticate: Basic realm="BookShop OPDS", charset="UTF-8"
+
+Unauthorized

@@ -1,0 +1,31 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=navigation; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:authors</id>
+  <title>Authors</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds/authors" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="up" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <entry>
+    <id>urn:bookshop:author:2</id>
+    <title>Frank Herbert</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">2 books</content>
+    <link rel="subsection" href="/opds/authors/2" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:author:1</id>
+    <title>Pat Shared</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">1 book</content>
+    <link rel="subsection" href="/opds/authors/1" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+</feed>

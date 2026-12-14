@@ -1,0 +1,5 @@
+{
+  "archives.detail.badge": "in {archive}",
+  "archives.detail.description": "Diese Datei liegt im ZIP-Archiv {archive}, unter {path}.",
+  "archives.delete.explanation": "Dateien in einem ZIP-Archiv können von der Bibliothek nicht von der Festplatte gelöscht werden. Sie können das Buch aber aus der Bibliothek entfernen; das ZIP-Archiv bleibt unverändert."
+}

@@ -1,0 +1,156 @@
+{
+  "bookId": 1,
+  "candidates": [
+    {
+      "coverUrl": null,
+      "externalId": "dUNE5eEEQBAJ",
+      "matchScore": 100,
+      "metadata": {
+        "authors": [
+          "Frank Herbert"
+        ],
+        "categories": [],
+        "description": null,
+        "isbn10": null,
+        "isbn13": null,
+        "language": "en",
+        "pageCount": null,
+        "publishedDate": "1976-01-01T00:00:00Z",
+        "publisher": null,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "title": "Children of Dune"
+      },
+      "provider": "googlebooks"
+    },
+    {
+      "coverUrl": "https://books.google.com/books/content?id=dUNEaQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "externalId": "dUNEaQAAQBAJ",
+      "matchScore": 60,
+      "metadata": {
+        "authors": [
+          "Frank Herbert"
+        ],
+        "categories": [
+          "Fiction / Science Fiction / General"
+        ],
+        "description": "Set on the desert planet Arrakis (fixture excerpt).",
+        "isbn10": "0441172717",
+        "isbn13": "9780441172719",
+        "language": "en",
+        "pageCount": 535,
+        "publishedDate": "1990-09-01T00:00:00Z",
+        "publisher": "Ace",
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "title": "Dune"
+      },
+      "provider": "googlebooks"
+    },
+    {
+      "coverUrl": null,
+      "externalId": "dUNE3cCCQBAJ",
+      "matchScore": 55,
+      "metadata": {
+        "authors": [
+          "Frank Herbert"
+        ],
+        "categories": [],
+        "description": null,
+        "isbn10": null,
+        "isbn13": null,
+        "language": null,
+        "pageCount": null,
+        "publishedDate": "1969-10-15T00:00:00Z",
+        "publisher": null,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "title": "Dune Messiah"
+      },
+      "provider": "googlebooks"
+    },
+    {
+      "coverUrl": null,
+      "externalId": "dUNE4dDDQBAJ",
+      "matchScore": 40,
+      "metadata": {
+        "authors": [
+          "Brian Herbert",
+          "Kevin J. Anderson"
+        ],
+        "categories": [
+          "Comics & Graphic Novels / Science Fiction",
+          "Comics & Graphic Novels / Media Tie-In",
+          "Fiction / Science Fiction / Space Opera",
+          "Fiction / Science Fiction / Military",
+          "Fiction / Science Fiction / Action & Adventure",
+          "Fiction / Science Fiction / Hard Science Fiction",
+          "Fiction / Science Fiction / Apocalyptic & Post-Apocalyptic",
+          "Fiction / Science Fiction / Galactic Empire",
+          "Fiction / Science Fiction / Alien Contact",
+          "Fiction / Science Fiction / Time Travel"
+        ],
+        "description": null,
+        "isbn10": null,
+        "isbn13": null,
+        "language": "en-GB",
+        "pageCount": null,
+        "publishedDate": null,
+        "publisher": null,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "title": "Dune: The Graphic Novel"
+      },
+      "provider": "googlebooks"
+    },
+    {
+      "coverUrl": null,
+      "externalId": "dUNE2bBBQBAJ",
+      "matchScore": 20,
+      "metadata": {
+        "authors": [],
+        "categories": [],
+        "description": null,
+        "isbn10": "0441013597",
+        "isbn13": "9780441013593",
+        "language": null,
+        "pageCount": null,
+        "publishedDate": null,
+        "publisher": null,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "title": "Dune"
+      },
+      "provider": "googlebooks"
+    }
+  ],
+  "providers": [
+    {
+      "error": "metadata provider openlibrary: search: http_error (status 503)",
+      "id": "openlibrary",
+      "status": "UNAVAILABLE"
+    },
+    {
+      "error": null,
+      "id": "googlebooks",
+      "status": "OK"
+    }
+  ],
+  "query": {
+    "authors": [
+      "Frank Herbert"
+    ],
+    "isbn": null,
+    "title": "Children of Dune"
+  }
+}

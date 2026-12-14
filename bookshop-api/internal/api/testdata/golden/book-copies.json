@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "archiveName": null,
+      "authors": [
+        "Frank Herbert"
+      ],
+      "bookId": 2,
+      "drm": false,
+      "fileType": "EPUB",
+      "files": [
+        {
+          "archiveEntryPath": null,
+          "drmProtected": false,
+          "fileName": "Dune.epub",
+          "fileSubPath": "Dune.epub",
+          "fileType": "EPUB",
+          "id": 2,
+          "primary": true,
+          "sizeBytes": 716
+        }
+      ],
+      "inArchive": false,
+      "sizeBytes": 716,
+      "title": "Dune"
+    }
+  ]
+}

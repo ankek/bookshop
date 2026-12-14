@@ -1,0 +1,125 @@
+{
+  "payload": {
+    "books": [
+      {
+        "id": 7,
+        "libraryId": 1,
+        "metadata": {
+          "allLocked": false,
+          "authors": [
+            "Frank Herbert"
+          ],
+          "authorsLocked": false,
+          "categories": [],
+          "categoriesLocked": false,
+          "coverLocked": false,
+          "coverUpdatedAt": null,
+          "description": "Desert planet.",
+          "descriptionLocked": false,
+          "externalIds": {
+            "openlibrary": "OL893415W"
+          },
+          "fieldSources": {
+            "authors": "EMBEDDED",
+            "categories": null,
+            "cover": null,
+            "description": "PROVIDER:openlibrary",
+            "isbn": null,
+            "language": null,
+            "pageCount": null,
+            "publishedDate": null,
+            "publisher": null,
+            "series": null,
+            "subtitle": null,
+            "tags": null,
+            "title": "MANUAL"
+          },
+          "isbn10": null,
+          "isbn13": null,
+          "isbnLocked": false,
+          "language": null,
+          "languageLocked": false,
+          "metadataMatchScore": 87,
+          "pageCount": null,
+          "pageCountLocked": false,
+          "publishedDate": null,
+          "publishedDateLocked": false,
+          "publisher": null,
+          "publisherLocked": false,
+          "seriesLocked": false,
+          "seriesName": null,
+          "seriesNumber": null,
+          "seriesTotal": null,
+          "subtitle": null,
+          "subtitleLocked": false,
+          "tags": [],
+          "tagsLocked": false,
+          "title": "Dune",
+          "titleLocked": true
+        },
+        "readStatus": "UNREAD",
+        "title": "Dune"
+      },
+      {
+        "id": 8,
+        "libraryId": 1,
+        "metadata": {
+          "allLocked": false,
+          "authors": [
+            "Frank Herbert"
+          ],
+          "authorsLocked": false,
+          "categories": [],
+          "categoriesLocked": false,
+          "coverLocked": false,
+          "coverUpdatedAt": null,
+          "description": "Desert planet.",
+          "descriptionLocked": false,
+          "externalIds": {
+            "openlibrary": "OL893415W"
+          },
+          "fieldSources": {
+            "authors": "EMBEDDED",
+            "categories": null,
+            "cover": null,
+            "description": "PROVIDER:openlibrary",
+            "isbn": null,
+            "language": null,
+            "pageCount": null,
+            "publishedDate": null,
+            "publisher": null,
+            "series": null,
+            "subtitle": null,
+            "tags": null,
+            "title": "MANUAL"
+          },
+          "isbn10": null,
+          "isbn13": null,
+          "isbnLocked": false,
+          "language": null,
+          "languageLocked": false,
+          "metadataMatchScore": 87,
+          "pageCount": null,
+          "pageCountLocked": false,
+          "publishedDate": null,
+          "publishedDateLocked": false,
+          "publisher": null,
+          "publisherLocked": false,
+          "seriesLocked": false,
+          "seriesName": null,
+          "seriesNumber": null,
+          "seriesTotal": null,
+          "subtitle": null,
+          "subtitleLocked": false,
+          "tags": [],
+          "tagsLocked": false,
+          "title": "Dune",
+          "titleLocked": true
+        },
+        "readStatus": "UNREAD",
+        "title": "Dune"
+      }
+    ]
+  },
+  "topic": "/queue/book-add"
+}

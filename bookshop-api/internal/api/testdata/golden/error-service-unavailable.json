@@ -1,0 +1,8 @@
+{
+  "code": "SERVICE_UNAVAILABLE",
+  "details": null,
+  "message": "Too many downloads in progress, retry shortly",
+  "path": "/api/v1/books/1/download",
+  "status": 503,
+  "timestamp": "<timestamp>"
+}

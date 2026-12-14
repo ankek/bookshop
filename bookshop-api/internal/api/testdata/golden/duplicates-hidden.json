@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "confidence": "HIGH",
+      "hiddenCount": 1,
+      "id": "<generated-id>",
+      "keeperDeleted": false,
+      "keeperId": 3,
+      "members": [
+        {
+          "archiveName": null,
+          "authors": [
+            "Jane Austen"
+          ],
+          "bookId": 3,
+          "coverUrl": null,
+          "differentIsbn": false,
+          "drm": false,
+          "fileType": "EPUB",
+          "hidden": false,
+          "inArchive": false,
+          "isbn13": null,
+          "language": null,
+          "readStatusCount": 0,
+          "reasons": [
+            "TITLE_AUTHORS"
+          ],
+          "seriesNumber": null,
+          "sizeBytes": 100,
+          "title": "Emma"
+        },
+        {
+          "archiveName": null,
+          "authors": [
+            "Jane Austen"
+          ],
+          "bookId": 4,
+          "coverUrl": null,
+          "differentIsbn": false,
+          "drm": false,
+          "fileType": "EPUB",
+          "hidden": true,
+          "inArchive": false,
+          "isbn13": null,
+          "language": null,
+          "readStatusCount": 0,
+          "reasons": [
+            "TITLE_AUTHORS"
+          ],
+          "seriesNumber": null,
+          "sizeBytes": 100,
+          "title": "Emma"
+        }
+      ],
+      "suggestedKeeperId": 3
+    }
+  ],
+  "page": 0,
+  "size": 25,
+  "total": 1
+}

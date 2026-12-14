@@ -1,0 +1,27 @@
+{
+  "content": [
+    {
+      "action": "SETTINGS_UPDATE",
+      "actor": "Golden",
+      "details": {
+        "changed": "appName"
+      },
+      "id": 4,
+      "occurredAt": "2026-09-14T21:41:00Z",
+      "remoteAddress": "192.0.2.11"
+    }
+  ],
+  "empty": false,
+  "first": false,
+  "last": true,
+  "number": 1,
+  "numberOfElements": 1,
+  "size": 1,
+  "sort": {
+    "empty": false,
+    "sorted": true,
+    "unsorted": false
+  },
+  "totalElements": 2,
+  "totalPages": 2
+}

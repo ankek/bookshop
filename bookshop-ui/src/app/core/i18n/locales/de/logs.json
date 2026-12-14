@@ -1,0 +1,9 @@
+{
+  "logs.title": "Serverprotokoll",
+  "logs.nav": "Protokolle",
+  "logs.empty": "Noch keine Protokollzeilen.",
+  "logs.disconnected": "Verbindung zum Server getrennt. Verbindung wird neu aufgebaut…",
+  "logs.live": "Live – die letzten {n} Zeilen werden angezeigt.",
+  "logs.clear": "Leeren",
+  "logs.list": "Protokollzeilen"
+}

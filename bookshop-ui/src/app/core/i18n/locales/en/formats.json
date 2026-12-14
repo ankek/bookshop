@@ -1,0 +1,10 @@
+{
+  "formats.label.EPUB": "EPUB",
+  "formats.label.PDF": "PDF",
+  "formats.label.CBX": "CBX (CBZ, CBR, CB7)",
+  "formats.label.FB2": "FB2",
+  "formats.label.MOBI": "MOBI",
+  "formats.label.AZW3": "AZW3 (AZW3, AZW)",
+  "formats.drm.badge": "DRM-protected",
+  "formats.drm.description": "This file is DRM-protected; it may not open in every reader."
+}

@@ -1,0 +1,10 @@
+{
+  "code": "VALIDATION_FAILED",
+  "details": [
+    "colour: unknown field"
+  ],
+  "message": "Invalid metadata",
+  "path": "/api/v1/books/1/metadata",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

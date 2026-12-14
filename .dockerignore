@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.vscode
+.dev
+
+bookshop-ui/node_modules
+bookshop-ui/dist
+bookshop-ui/.angular
+bookshop-ui/test-results

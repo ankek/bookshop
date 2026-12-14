@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "error": null,
+      "finishedAt": "<finishedAt>",
+      "id": "<generated-id>",
+      "libraryId": 1,
+      "progress": {
+        "currentFile": "",
+        "processed": 2,
+        "total": 2
+      },
+      "startedAt": "<startedAt>",
+      "status": "COMPLETED",
+      "type": "LIBRARY_SCAN"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 1,
+  "size": 20,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "totalElements": 1,
+  "totalPages": 1
+}

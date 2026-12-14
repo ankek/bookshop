@@ -1,0 +1,30 @@
+{
+  "admin": true,
+  "createdAt": "<createdAt>",
+  "email": null,
+  "id": 1,
+  "libraryIds": [],
+  "permissions": {
+    "CAN_ACCESS_BOOKDROP": true,
+    "CAN_BULK_DELETE": true,
+    "CAN_BULK_EDIT": true,
+    "CAN_BULK_EMAIL": true,
+    "CAN_BULK_METADATA_REFRESH": true,
+    "CAN_BULK_MOVE_FILES": true,
+    "CAN_BULK_SHELF_ASSIGN": true,
+    "CAN_DELETE_BOOK": true,
+    "CAN_DOWNLOAD": true,
+    "CAN_EDIT_METADATA": true,
+    "CAN_EMAIL_BOOK": true,
+    "CAN_MANAGE_FONTS": true,
+    "CAN_MANAGE_ICONS": true,
+    "CAN_MANAGE_LIBRARY": true,
+    "CAN_MANAGE_TASKS": true,
+    "CAN_SYNC_KOBO": true,
+    "CAN_SYNC_KOREADER": true,
+    "CAN_UPLOAD": true,
+    "CAN_VIEW_STATS": true
+  },
+  "updatedAt": "<updatedAt>",
+  "username": "admin"
+}

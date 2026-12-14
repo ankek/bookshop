@@ -1,0 +1,8 @@
+{
+  "appName": "BookShop",
+  "authMethods": [
+    "LOCAL"
+  ],
+  "setupCompleted": true,
+  "version": "<version>"
+}

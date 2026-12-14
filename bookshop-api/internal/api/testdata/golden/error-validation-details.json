@@ -1,0 +1,10 @@
+{
+  "code": "VALIDATION_FAILED",
+  "details": [
+    "defaultPageSize must be between 1 and 200"
+  ],
+  "message": "Invalid settings",
+  "path": "/api/v1/settings",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

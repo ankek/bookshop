@@ -1,0 +1,14 @@
+{
+  "error": "<error>",
+  "finishedAt": "<finishedAt>",
+  "id": "<generated-id>",
+  "libraryId": 1,
+  "progress": {
+    "currentFile": "<currentFile>",
+    "processed": "<processed>",
+    "total": "<total>"
+  },
+  "startedAt": "<startedAt>",
+  "status": "<status>",
+  "type": "METADATA_REFRESH"
+}

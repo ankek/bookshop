@@ -1,0 +1,15 @@
+{
+  "archives.form.toggle": "Scan inside ZIP archives",
+  "archives.form.help.kept": "Books found inside .zip files are listed in your library and streamed on demand.",
+  "archives.form.help.never": "Nothing is ever extracted to disk, and your archives are never changed or deleted.",
+  "archives.form.help.bookPerFolder": "With the one-book-per-folder organization, a ZIP archive counts as a single folder entry, so its contents are not split into separate books by folder.",
+  "archives.form.confirm.title": "Stop scanning ZIP archives?",
+  "archives.form.confirm.bodyCount": "{count} archives are in this library. Their books will be hidden from the library at the next scan.",
+  "archives.form.confirm.bodyGeneric": "Books inside ZIP archives will be hidden from the library at the next scan.",
+  "archives.form.confirm.accept": "Stop scanning archives",
+  "archives.form.confirm.cancel": "Keep scanning archives",
+  "archives.form.saved": "Saved. The archive setting takes effect at the next scan.",
+  "archives.form.scanNow": "Scan now",
+  "archives.form.done": "Done",
+  "archives.form.scanStarted": "Scan started."
+}

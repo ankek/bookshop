@@ -1,0 +1,14 @@
+{
+  "key": "/books/OL26211572M",
+  "type": {"key": "/type/edition"},
+  "title": "The Colour of Magic",
+  "series": ["Discworld #1"],
+  "publish_date": "1990",
+  "publishers": ["Corgi"],
+  "number_of_pages": 288,
+  "isbn_10": ["0552124753"],
+  "isbn_13": ["9780552124751"],
+  "covers": [7892565],
+  "works": [{"key": "/works/OL453657W"}],
+  "languages": [{"key": "/languages/eng"}]
+}

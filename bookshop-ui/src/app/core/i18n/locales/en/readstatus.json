@@ -1,0 +1,9 @@
+{
+  "readstatus.group": "Reading status",
+  "readstatus.UNREAD": "Unread",
+  "readstatus.READING": "Reading",
+  "readstatus.READ": "Read",
+  "readstatus.announce.UNREAD": "Marked as Unread",
+  "readstatus.announce.READING": "Marked as Reading",
+  "readstatus.announce.READ": "Marked as Read"
+}

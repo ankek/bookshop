@@ -1,0 +1,24 @@
+{
+  "remaining": 0,
+  "results": [
+    {
+      "applied": [
+        "publisher"
+      ],
+      "bookId": 1,
+      "id": 1,
+      "skipped": []
+    },
+    {
+      "applied": [],
+      "bookId": 2,
+      "id": 2,
+      "skipped": [
+        {
+          "field": "publisher",
+          "reason": "CHANGED"
+        }
+      ]
+    }
+  ]
+}

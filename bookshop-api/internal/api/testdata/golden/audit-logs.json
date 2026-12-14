@@ -1,0 +1,45 @@
+{
+  "content": [
+    {
+      "action": "LOGIN_FAILURE",
+      "actor": "Golden",
+      "details": {},
+      "id": 5,
+      "occurredAt": "2026-09-14T21:42:00Z",
+      "remoteAddress": "192.0.2.12"
+    },
+    {
+      "action": "SETTINGS_UPDATE",
+      "actor": "Golden",
+      "details": {
+        "changed": "appName"
+      },
+      "id": 4,
+      "occurredAt": "2026-09-14T21:41:00Z",
+      "remoteAddress": "192.0.2.11"
+    },
+    {
+      "action": "LOGIN_FAILURE",
+      "actor": "Golden",
+      "details": {
+        "username": "anton"
+      },
+      "id": 3,
+      "occurredAt": "2026-09-14T21:40:00Z",
+      "remoteAddress": "192.0.2.10"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 3,
+  "size": 20,
+  "sort": {
+    "empty": false,
+    "sorted": true,
+    "unsorted": false
+  },
+  "totalElements": 3,
+  "totalPages": 1
+}

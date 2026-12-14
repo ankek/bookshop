@@ -1,0 +1,8 @@
+{
+  "code": "BOOK_NOT_FOUND",
+  "details": null,
+  "message": "No such book",
+  "path": "/api/v1/books/999999",
+  "status": 404,
+  "timestamp": "<timestamp>"
+}

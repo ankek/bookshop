@@ -1,0 +1,8 @@
+{
+  "code": "TASK_NOT_FOUND",
+  "details": null,
+  "message": "No such task",
+  "path": "/api/v1/metadata/refresh/no-such-task/summary",
+  "status": 404,
+  "timestamp": "<timestamp>"
+}

@@ -1,0 +1,8 @@
+{
+  "code": "DUPLICATE_STATE_CONFLICT",
+  "details": null,
+  "message": "The book is not a hidden copy",
+  "path": "/api/v1/books/2/keeper",
+  "status": 409,
+  "timestamp": "<timestamp>"
+}

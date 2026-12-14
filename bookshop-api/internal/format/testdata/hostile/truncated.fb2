@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+<description>
+<title-info>
+<genre>sf</genre>
+<author><first-name>Fixture</first-name><middle-name>Q.</middle-name><last-name>Author</last-name></author>
+<author><first-name>Second</first-name><last-name>Writer</last-name></author>
+<book-title>Test Book One<

@@ -1,0 +1,8 @@
+{
+  "code": "ENDPOINT_NOT_FOUND",
+  "details": null,
+  "message": "No such endpoint",
+  "path": "/api/v1/no-such-thing",
+  "status": 404,
+  "timestamp": "<timestamp>"
+}

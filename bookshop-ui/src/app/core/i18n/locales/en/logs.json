@@ -1,0 +1,9 @@
+{
+  "logs.title": "Server log",
+  "logs.nav": "Logs",
+  "logs.empty": "No log lines yet.",
+  "logs.disconnected": "Disconnected from the server. Reconnecting…",
+  "logs.live": "Live — showing the last {n} lines.",
+  "logs.clear": "Clear",
+  "logs.list": "Log lines"
+}

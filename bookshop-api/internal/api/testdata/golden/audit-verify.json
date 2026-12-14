@@ -1,0 +1,14 @@
+{
+  "error": null,
+  "finishedAt": null,
+  "id": "<generated-id>",
+  "libraryId": null,
+  "progress": {
+    "currentFile": "",
+    "processed": 0,
+    "total": 0
+  },
+  "startedAt": "<startedAt>",
+  "status": "QUEUED",
+  "type": "AUDIT_VERIFY"
+}

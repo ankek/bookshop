@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+<description>
+<title-info>
+<genre>sf</genre>
+<author><first-name>Fixture</first-name><middle-name>Q.</middle-name><last-name>Author</last-name></author>
+<author><first-name>Second</first-name><last-name>Writer</last-name></author>
+<book-title>Test Book One</book-title>
+<annotation><p>A tiny self-authored fixture.</p></annotation>
+<date>2020</date>
+<coverpage><image l:href="#cover.png"/></coverpage>
+<lang>en</lang>
+<sequence name="Fixture Saga" number="1"/>
+</title-info>
+<document-info><author><nickname>gen</nickname></author><date>2020-01-01</date><id>fixture-fb2-1</id><version>1.0</version></document-info>
+</description>
+<body><section><title><p>Chapter 1</p></title><p>Hello fixture.</p></section></body>
+<binary id="cover.png" content-type="image/png">iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAGUlEQVR4nGI5ISfHgA0wYRUdtBKAAAAA///TIgEX1VH0RwAAAABJRU5ErkJggg==</binary>
+</FictionBook>

@@ -1,0 +1,23 @@
+{
+  "names": [
+    "/queue/task-progress",
+    "/queue/library-scan-progress",
+    "/queue/book-add",
+    "/queue/book-update",
+    "/queue/books-remove",
+    "/queue/book-cover-update",
+    "/queue/library-health",
+    "/queue/log",
+    "/queue/session-revoked",
+    "/queue/book-metadata-update",
+    "/queue/book-metadata-batch-update",
+    "/queue/book-metadata-batch-progress",
+    "/queue/bookimport-file"
+  ],
+  "reserved": [
+    "/queue/book-metadata-batch-progress",
+    "/queue/book-metadata-batch-update",
+    "/queue/book-metadata-update",
+    "/queue/bookimport-file"
+  ]
+}

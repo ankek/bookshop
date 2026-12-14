@@ -1,0 +1,6 @@
+{
+  "auth.sessionRevoked": "Ihre Sitzung wurde beendet: {reason}",
+  "auth.sessionRevokedGeneric": "Ihre Sitzung wurde von einem Administrator beendet. Bitte melden Sie sich erneut an.",
+  "common.close": "Schließen",
+  "common.retry": "Erneut versuchen"
+}

@@ -1,0 +1,8 @@
+{
+  "code": "PROVIDER_NOT_FOUND",
+  "details": null,
+  "message": "No such provider",
+  "path": "/api/v1/books/1/cover/fetch",
+  "status": 404,
+  "timestamp": "<timestamp>"
+}

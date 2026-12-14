@@ -1,0 +1,26 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=acquisition; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:random</id>
+  <title>Random</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds/random" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="up" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <entry>
+    <id>urn:bookshop:book:52</id>
+    <title>Solo Tale</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Solo Author</name>
+    </author>
+    <dc:language>en</dc:language>
+    <link rel="http://opds-spec.org/image" href="/opds/books/52/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/52/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/52/files/52/download" type="application/epub+zip" title="EPUB" length="994"></link>
+  </entry>
+</feed>

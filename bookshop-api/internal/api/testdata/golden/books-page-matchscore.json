@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "addedAt": "<addedAt>",
+      "deleted": false,
+      "files": [
+        {
+          "archiveEntryPath": null,
+          "drmProtected": false,
+          "fileName": "two.epub",
+          "fileSubPath": "r/two.epub",
+          "fileType": "EPUB",
+          "id": 3,
+          "primary": true,
+          "sizeBytes": 709
+        }
+      ],
+      "hiddenCopyCount": 0,
+      "id": 3,
+      "libraryId": 1,
+      "metadata": {
+        "allLocked": false,
+        "authors": [
+          "Ann One"
+        ],
+        "authorsLocked": false,
+        "categories": [],
+        "categoriesLocked": false,
+        "coverLocked": false,
+        "coverUpdatedAt": null,
+        "description": null,
+        "descriptionLocked": false,
+        "externalIds": {},
+        "fieldSources": {
+          "authors": "EMBEDDED",
+          "categories": null,
+          "cover": null,
+          "description": null,
+          "isbn": null,
+          "language": "EMBEDDED",
+          "pageCount": null,
+          "publishedDate": null,
+          "publisher": null,
+          "series": null,
+          "subtitle": null,
+          "tags": null,
+          "title": "EMBEDDED"
+        },
+        "isbn10": null,
+        "isbn13": null,
+        "isbnLocked": false,
+        "language": "en",
+        "languageLocked": false,
+        "metadataMatchScore": 30,
+        "pageCount": null,
+        "pageCountLocked": false,
+        "publishedDate": null,
+        "publishedDateLocked": false,
+        "publisher": null,
+        "publisherLocked": false,
+        "seriesLocked": false,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "subtitleLocked": false,
+        "tags": [],
+        "tagsLocked": false,
+        "title": "Refresh Two",
+        "titleLocked": false
+      },
+      "readStatus": "UNREAD"
+    },
+    {
+      "addedAt": "<addedAt>",
+      "deleted": false,
+      "files": [
+        {
+          "archiveEntryPath": null,
+          "drmProtected": false,
+          "fileName": "one.epub",
+          "fileSubPath": "r/one.epub",
+          "fileType": "EPUB",
+          "id": 1,
+          "primary": true,
+          "sizeBytes": 705
+        }
+      ],
+      "hiddenCopyCount": 0,
+      "id": 1,
+      "libraryId": 1,
+      "metadata": {
+        "allLocked": false,
+        "authors": [
+          "Ann One"
+        ],
+        "authorsLocked": false,
+        "categories": [],
+        "categoriesLocked": false,
+        "coverLocked": false,
+        "coverUpdatedAt": null,
+        "description": null,
+        "descriptionLocked": false,
+        "externalIds": {},
+        "fieldSources": {
+          "authors": "EMBEDDED",
+          "categories": null,
+          "cover": null,
+          "description": null,
+          "isbn": null,
+          "language": "EMBEDDED",
+          "pageCount": null,
+          "publishedDate": null,
+          "publisher": null,
+          "series": null,
+          "subtitle": null,
+          "tags": null,
+          "title": "EMBEDDED"
+        },
+        "isbn10": null,
+        "isbn13": null,
+        "isbnLocked": false,
+        "language": "en",
+        "languageLocked": false,
+        "metadataMatchScore": 80,
+        "pageCount": null,
+        "pageCountLocked": false,
+        "publishedDate": null,
+        "publishedDateLocked": false,
+        "publisher": null,
+        "publisherLocked": false,
+        "seriesLocked": false,
+        "seriesName": null,
+        "seriesNumber": null,
+        "seriesTotal": null,
+        "subtitle": null,
+        "subtitleLocked": false,
+        "tags": [],
+        "tagsLocked": false,
+        "title": "Refresh One",
+        "titleLocked": false
+      },
+      "readStatus": "UNREAD"
+    }
+  ],
+  "empty": false,
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 2,
+  "size": 20,
+  "sort": {
+    "empty": false,
+    "sorted": true,
+    "unsorted": false
+  },
+  "totalElements": 2,
+  "totalPages": 1
+}

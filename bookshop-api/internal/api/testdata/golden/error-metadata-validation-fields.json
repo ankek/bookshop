@@ -1,0 +1,11 @@
+{
+  "code": "VALIDATION_FAILED",
+  "details": [
+    "title: must not be null",
+    "pageCount: page count -3 is negative"
+  ],
+  "message": "Invalid metadata",
+  "path": "/api/v1/books/1/metadata",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

@@ -1,0 +1,477 @@
+/* BookShop design tokens and base elements.
+ *
+ * Two surfaces: a fixed dark rail that never changes with the theme, so the
+ * library's scope is always in the same place and the same colour, and a
+ * content surface that follows the reader's system theme. Book covers are the
+ * only saturated things on the page; the chrome stays out of their way.
+ */
+
+:root {
+  color-scheme: light;
+
+  --paper: #faf9f7;
+  --surface: #ffffff;
+  --surface-sunken: #f2f0ec;
+  --surface-hover: #f6f4f1;
+  --border: #e3dfd8;
+  --border-strong: #cdc7bc;
+
+  --ink: #1c1a17;
+  --ink-muted: #6b6459;
+  --ink-faint: #726a5e; /* >= 4.5:1 on paper, surface and sunken (WCAG 1.4.3) */
+
+  --accent: #9a5b23;
+  --accent-hover: #7f4a1a;
+  --accent-soft: #f7ecdf;
+  --accent-ink: #ffffff;
+
+  --danger: #a33131;
+  --danger-soft: #fbeceb;
+  --success: #2f6a45;
+  --success-soft: #e9f3ec;
+  --warning: #8a6414;
+  --warning-soft: #fbf1da;
+
+  /* The rail is theme-independent by design. */
+  --rail: #16181c;
+  --rail-raised: #212429;
+  --rail-border: #2c3037;
+  --rail-ink: #e8e6e2;
+  --rail-ink-muted: #8f9299;
+
+  --radius: 8px;
+  --radius-lg: 14px;
+  --shadow: 0 1px 2px rgb(28 26 23 / 6%), 0 4px 12px rgb(28 26 23 / 5%);
+  --shadow-lifted: 0 2px 6px rgb(28 26 23 / 10%), 0 12px 28px rgb(28 26 23 / 10%);
+
+  --rail-width: 244px;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --paper: #14161a;
+    --surface: #1b1e23;
+    --surface-sunken: #16181c;
+    --surface-hover: #23272d;
+    --border: #2c3037;
+    --border-strong: #3d434c;
+
+    --ink: #e9e7e3;
+    --ink-muted: #a2a6ad;
+    --ink-faint: #8a8f97; /* >= 4.5:1 on paper, surface and hover */
+
+    --accent: #d99552;
+    --accent-hover: #eaa663;
+    --accent-soft: #2c2419;
+    --accent-ink: #1a1206;
+
+    --danger: #e08b86;
+    --danger-soft: #33211f;
+    --success: #7fc09a;
+    --success-soft: #1c2a22;
+    --warning: #d8b26a;
+    --warning-soft: #2b2517;
+
+    --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 4px 12px rgb(0 0 0 / 30%);
+    --shadow-lifted: 0 2px 6px rgb(0 0 0 / 45%), 0 12px 28px rgb(0 0 0 / 40%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.011em;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 17px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* --- Form controls ------------------------------------------------------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field > label:not(.checkbox),
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+/* Every text-like input. An <input> with no type attribute is a text field but
+   does not match input[type='text'], so match by exclusion instead. */
+input:not(
+  [type='checkbox'],
+  [type='radio'],
+  [type='range'],
+  [type='file'],
+  [type='color'],
+  [type='button'],
+  [type='submit'],
+  [type='reset'],
+  [type='image'],
+  [type='hidden']
+),
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  transition:
+    border-color 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+input:disabled,
+select:disabled,
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.checkbox input {
+  margin: 2px 0 0;
+  accent-color: var(--accent);
+}
+
+/* A checkbox whose label carries an explanation puts it on its own line;
+   inline, the two run together into one unreadable sentence. */
+.checkbox .hint {
+  display: block;
+}
+
+/* --- Buttons ------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 550;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.12s ease,
+    border-color 0.12s ease,
+    color 0.12s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+/* Disabled primary: flat sunken fill with a border and muted text (>= 4.5:1),
+   so it reads as inert rather than as a faded call to action. */
+.btn-primary:disabled {
+  border-color: var(--border-strong);
+  background: var(--surface-sunken);
+  color: var(--ink-faint);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  border-color: var(--border-strong);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--surface-hover);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-muted);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.btn-danger:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+/* --- Surfaces ------------------------------------------------------------ */
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.card-pad {
+  padding: 18px 20px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.spread {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+.faint {
+  color: var(--ink-faint);
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* --- Chips and status ---------------------------------------------------- */
+
+.chip {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-sunken);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.chip-accent {
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.status {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.status::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentcolor;
+  content: '';
+}
+
+.status-running {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.status-ok {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.status-failed {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.status-idle {
+  background: var(--surface-sunken);
+  color: var(--ink-muted);
+}
+
+/* --- Tables -------------------------------------------------------------- */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+/* --- Banners ------------------------------------------------------------- */
+
+.banner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: 13px;
+}
+
+.banner-error {
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.banner-warning {
+  border-color: color-mix(in srgb, var(--warning) 35%, transparent);
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.banner-info {
+  border-color: var(--border);
+  background: var(--surface-sunken);
+  color: var(--ink-muted);
+}
+
+/* --- Utility ------------------------------------------------------------- */
+
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

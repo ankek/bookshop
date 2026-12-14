@@ -1,0 +1,9 @@
+{
+  "opds.title": "OPDS catalog",
+  "opds.url.label": "Catalog URL",
+  "opds.url.copy": "Copy",
+  "opds.url.copy.aria": "Copy catalog URL",
+  "opds.url.copied": "Catalog URL copied.",
+  "opds.url.copyFailed": "Could not copy. The URL is selected, copy it manually.",
+  "opds.login.hint": "Use your BookShop username and password in your reader app."
+}

@@ -1,0 +1,8 @@
+{
+  "code": "INVALID_SORT_FIELD",
+  "details": null,
+  "message": "unknown sort field \"nope\"",
+  "path": "/api/v1/books",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

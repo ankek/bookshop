@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "bookIds": [
+      7,
+      8
+    ],
+    "libraryId": 1
+  },
+  "topic": "/queue/books-remove"
+}

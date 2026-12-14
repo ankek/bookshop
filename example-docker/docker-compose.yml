@@ -1,0 +1,49 @@
+# BookShop — two containers, as the constitution requires: one application
+# container plus one database (input.md §1, quality bars).
+
+services:
+  bookshop:
+    # Set BOOKSHOP_IMAGE to run another image, e.g. one built by ../builder.sh:
+    #   BOOKSHOP_IMAGE=bookshop:local docker compose up -d
+    image: ${BOOKSHOP_IMAGE:-ghcr.io/ankek/bookshop:latest}
+    container_name: bookshop
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://bookshop:sc2mq7LjhDXGHzQAF7sc2mq7LjhDXGHzQAF7@postgres:5432/bookshop?sslmode=disable
+      USER_ID: ${APP_USER_ID:-1000}
+      GROUP_ID: ${APP_GROUP_ID:-1000}
+      TZ: ${TZ:-Etc/UTC}
+      # Uncomment for storage where writes are unsafe (NAS, network mounts).
+      # All write and reorganize actions become unavailable.
+      # READ_ONLY_STORAGE: "true"
+      #
+      # Leave ALLOWED_ORIGINS unset for same-origin. It does not accept "*".
+      # ALLOWED_ORIGINS: https://books.example.com
+    volumes:
+      # The content root: a mount ROOT holding many libraries, not one library.
+      - ./library:/library
+      # The watched drop folder.
+      - ./import:/import
+      # Caches, covers, thumbnails, generated pages.
+      - ./data:/app/data
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:17-alpine
+    container_name: bookshop-db
+    environment:
+      POSTGRES_USER: bookshop
+      POSTGRES_PASSWORD: sc2mq7LjhDXGHzQAF7sc2mq7LjhDXGHzQAF7
+      POSTGRES_DB: bookshop
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bookshop"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped

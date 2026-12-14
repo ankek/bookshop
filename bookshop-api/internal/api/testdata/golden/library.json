@@ -1,0 +1,27 @@
+{
+  "allowedFormats": [
+    "EPUB",
+    "PDF",
+    "CBX"
+  ],
+  "bookCount": 2,
+  "createdAt": "<createdAt>",
+  "fileNamingPattern": null,
+  "formatPriority": [
+    "EPUB",
+    "PDF"
+  ],
+  "id": 1,
+  "name": "Fiction",
+  "organizationMode": "AUTO_DETECT",
+  "paths": [
+    {
+      "id": 1,
+      "path": "."
+    }
+  ],
+  "pollIntervalSeconds": 300,
+  "scanArchives": false,
+  "watch": false,
+  "watchMode": "AUTO"
+}

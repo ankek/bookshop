@@ -1,0 +1,8 @@
+{
+  "duplicates.health.title": "Duplicates",
+  "duplicates.health.summary": "{count} possible duplicates",
+  "duplicates.health.summaryOne": "1 possible duplicate",
+  "duplicates.health.hidden": "{count} hidden copies",
+  "duplicates.health.review": "Review duplicates",
+  "duplicates.health.reviewLabel": "Review possible duplicates in {library}"
+}

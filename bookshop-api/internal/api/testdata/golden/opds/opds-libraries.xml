@@ -1,0 +1,24 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=navigation; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:libraries</id>
+  <title>Libraries</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds/libraries" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="up" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <entry>
+    <id>urn:bookshop:library:1</id>
+    <title>Library One</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">3 books</content>
+    <link rel="subsection" href="/opds/libraries/1" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+</feed>

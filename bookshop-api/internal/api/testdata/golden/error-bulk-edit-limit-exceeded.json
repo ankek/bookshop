@@ -1,0 +1,8 @@
+{
+  "code": "BULK_LIMIT_EXCEEDED",
+  "details": null,
+  "message": "At most 500 books can be edited per request",
+  "path": "/api/v1/books/metadata/bulk-edit",
+  "status": 400,
+  "timestamp": "<timestamp>"
+}

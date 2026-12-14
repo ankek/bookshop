@@ -1,0 +1,73 @@
+{
+  "addedAt": "<addedAt>",
+  "deleted": false,
+  "files": [
+    {
+      "archiveEntryPath": null,
+      "drmProtected": false,
+      "fileName": "Children.epub",
+      "fileSubPath": "Children.epub",
+      "fileType": "EPUB",
+      "id": 1,
+      "primary": true,
+      "sizeBytes": 716
+    }
+  ],
+  "hiddenCopyCount": 0,
+  "id": 1,
+  "libraryId": 1,
+  "metadata": {
+    "allLocked": false,
+    "authors": [
+      "Frank Herbert"
+    ],
+    "authorsLocked": false,
+    "categories": [],
+    "categoriesLocked": true,
+    "coverLocked": false,
+    "coverUpdatedAt": null,
+    "description": null,
+    "descriptionLocked": false,
+    "externalIds": {},
+    "fieldSources": {
+      "authors": "EMBEDDED",
+      "categories": null,
+      "cover": null,
+      "description": null,
+      "isbn": null,
+      "language": "EMBEDDED",
+      "pageCount": "MANUAL",
+      "publishedDate": null,
+      "publisher": "MANUAL",
+      "series": null,
+      "subtitle": "MANUAL",
+      "tags": "MANUAL",
+      "title": "EMBEDDED"
+    },
+    "isbn10": null,
+    "isbn13": null,
+    "isbnLocked": false,
+    "language": "en",
+    "languageLocked": false,
+    "metadataMatchScore": null,
+    "pageCount": 412,
+    "pageCountLocked": true,
+    "publishedDate": null,
+    "publishedDateLocked": false,
+    "publisher": "Golden House",
+    "publisherLocked": true,
+    "seriesLocked": false,
+    "seriesName": null,
+    "seriesNumber": null,
+    "seriesTotal": null,
+    "subtitle": "A Golden Subtitle",
+    "subtitleLocked": true,
+    "tags": [
+      "golden"
+    ],
+    "tagsLocked": true,
+    "title": "Children of Dune",
+    "titleLocked": false
+  },
+  "readStatus": "READ"
+}

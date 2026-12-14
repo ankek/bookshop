@@ -1,0 +1,16 @@
+{
+  "key": "/books/OL1000001M",
+  "type": {"key": "/type/edition"},
+  "title": "  Der   Fuchs  ",
+  "subtitle": "Eine Erzählung",
+  "authors": [{"key": "/authors/OL1000001A"}, {"key": "/authors/OL1000002A"}, {"key": "/authors/OL1000003A"}, {"key": "/authors/OL1000004A"}, {"key": "/authors/bogus"}],
+  "description": "<p>Ein <b>schlauer</b> Fuchs &amp; drei Bauern.</p><script>alert(1)</script><!-- note --><br/>Zweiter&nbsp;Absatz &lt;b&gt;literal&lt;/b&gt;",
+  "publish_date": "c1975",
+  "publishers": ["  Rowohlt  ", "Second Publisher"],
+  "series": ["", "Rororo Rotfuchs ; 12"],
+  "isbn_10": ["invalid", "3-499-20112-7"],
+  "number_of_pages": "320",
+  "languages": [{"key": "/languages/ger"}],
+  "covers": [-1, 42],
+  "subjects": ["Foxes", "Fiction", "foxes", 7, {"name": "object subject"}]
+}

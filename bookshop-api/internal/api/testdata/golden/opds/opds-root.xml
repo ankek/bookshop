@@ -1,0 +1,71 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=navigation; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:root</id>
+  <title>BookShop</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="search" href="/opds/search.xml" type="application/opensearchdescription+xml"></link>
+  <link rel="search" href="/opds/search?q={searchTerms}" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <entry>
+    <id>urn:bookshop:feed:recent</id>
+    <title>Recent</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Recently added books</content>
+    <link rel="http://opds-spec.org/sort/new" href="/opds/recent" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:books</id>
+    <title>All books</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Every book, by title</content>
+    <link rel="subsection" href="/opds/books" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:authors</id>
+    <title>Authors</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Browse by author</content>
+    <link rel="subsection" href="/opds/authors" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:series</id>
+    <title>Series</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Browse by series</content>
+    <link rel="subsection" href="/opds/series" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:libraries</id>
+    <title>Libraries</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Browse by library</content>
+    <link rel="subsection" href="/opds/libraries" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:formats</id>
+    <title>Formats</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Browse by file format</content>
+    <link rel="subsection" href="/opds/formats" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:status</id>
+    <title>My reading status</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Reading, unread and read books</content>
+    <link rel="subsection" href="/opds/status" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:feed:random</id>
+    <title>Random</title>
+    <updated>&lt;updated&gt;</updated>
+    <content type="text">Fifty books chosen at random</content>
+    <link rel="subsection" href="/opds/random" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  </entry>
+</feed>

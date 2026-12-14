@@ -1,0 +1,96 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 412,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "dUNEaQAAQBAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "authors": ["Frank Herbert"],
+        "publisher": "Ace",
+        "publishedDate": "1990-09",
+        "description": "Set on the desert planet Arrakis (fixture excerpt).",
+        "industryIdentifiers": [
+          {"type": "ISBN_13", "identifier": "9780441172719"},
+          {"type": "ISBN_10", "identifier": "0441172717"}
+        ],
+        "pageCount": 535,
+        "categories": ["Fiction / Science Fiction / General"],
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dUNEaQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dUNEaQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dUNE2bBBQBAJ",
+      "volumeInfo": {
+        "title": "Dune",
+        "industryIdentifiers": [
+          {"type": "ISBN_10", "identifier": "0441013597"},
+          {"type": "OTHER", "identifier": "UOM:39015012345678"}
+        ]
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dUNE3cCCQBAJ",
+      "volumeInfo": {
+        "title": "Dune Messiah",
+        "authors": ["Frank Herbert", " ", "Frank Herbert"],
+        "publishedDate": "1969-10-15T00:00:00Z",
+        "pageCount": 0,
+        "imageLinks": {"thumbnail": "https://evil.example/cover.jpg"},
+        "language": ""
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bad id!",
+      "volumeInfo": {"title": "Volume with an id outside the Google format"}
+    },
+    {
+      "kind": "books#volume",
+      "id": "dUNE4dDDQBAJ",
+      "volumeInfo": {
+        "title": "Dune: The Graphic Novel",
+        "authors": ["Brian Herbert", "Kevin J. Anderson"],
+        "publishedDate": "202?",
+        "categories": [
+          "Comics & Graphic Novels / Science Fiction",
+          "Comics & Graphic Novels / Media Tie-In",
+          "comics & graphic novels / science fiction",
+          "Fiction / Science Fiction / Space Opera",
+          "Fiction / Science Fiction / Military",
+          "Fiction / Science Fiction / Action & Adventure",
+          "Fiction / Science Fiction / Hard Science Fiction",
+          "Fiction / Science Fiction / Apocalyptic & Post-Apocalyptic",
+          "Fiction / Science Fiction / Galactic Empire",
+          "Fiction / Science Fiction / Alien Contact",
+          "Fiction / Science Fiction / Time Travel",
+          "Fiction / Science Fiction / Cyberpunk"
+        ],
+        "industryIdentifiers": [{"type": "ISBN_13", "identifier": "9780000000001"}],
+        "language": "en-GB"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dUNE5eEEQBAJ",
+      "volumeInfo": {
+        "title": "Children of Dune",
+        "authors": ["Frank Herbert"],
+        "publishedDate": "1976",
+        "language": "en"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dUNE6fFFQBAJ",
+      "volumeInfo": {"title": "God Emperor of Dune", "authors": ["Frank Herbert"], "publishedDate": "1981"}
+    }
+  ]
+}

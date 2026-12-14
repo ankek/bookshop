@@ -1,0 +1,35 @@
+{
+  "archives": {
+    "count": 0,
+    "encryptedEntries": 0,
+    "items": [],
+    "skippedEntries": 0,
+    "unreadable": 0
+  },
+  "bookCount": 2,
+  "duplicates": {
+    "candidateBooks": 0,
+    "candidateGroups": 0,
+    "hiddenBooks": 0
+  },
+  "fileCount": 2,
+  "filesByFormat": {
+    "EPUB": 2
+  },
+  "libraryId": 1,
+  "paths": [
+    {
+      "exists": true,
+      "path": ".",
+      "readable": true,
+      "writable": true
+    }
+  ],
+  "reachable": true,
+  "watch": {
+    "enabled": false,
+    "fallbackReason": null,
+    "mechanism": "OFF",
+    "mode": "AUTO"
+  }
+}

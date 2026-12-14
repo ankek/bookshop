@@ -1,0 +1,52 @@
+# Development stack: the app, built from this checkout, plus its database.
+#
+#   docker compose -f dev.docker-compose.yml up -d --build
+#   open http://localhost:8080
+#
+# Library, import and data folders live under .dev/ (git-ignored). Drop books
+# into .dev/library/<some-library>/ and create a library over that subpath.
+#
+# To run the server on the host with `go run` instead, start the database only:
+#
+#   docker compose -f dev.docker-compose.yml up -d postgres
+#   cd bookshop-api && DATABASE_URL=postgres://bookshop:bookshop@localhost:5432/bookshop?sslmode=disable \
+#     LIBRARY_ROOT=../.dev/library IMPORT_DIR=../.dev/import DATA_DIR=../.dev/data \
+#     LOG_FORMAT=text go run ./cmd/bookshop
+
+services:
+  bookshop:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bookshop:local
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://bookshop:bookshop@postgres:5432/bookshop?sslmode=disable
+      USER_ID: ${APP_USER_ID:-1000}
+      GROUP_ID: ${APP_GROUP_ID:-1000}
+      TZ: ${TZ:-Etc/UTC}
+      LOG_FORMAT: text
+    volumes:
+      - ./.dev/library:/library
+      - ./.dev/import:/import
+      - ./.dev/data:/app/data
+    ports:
+      # Override when 8080 is taken: BOOKSHOP_PORT=8090 docker compose ...
+      - "${BOOKSHOP_PORT:-8080}:8080"
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: bookshop
+      POSTGRES_PASSWORD: bookshop
+      POSTGRES_DB: bookshop
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bookshop"]
+      interval: 5s
+      timeout: 5s
+      retries: 10

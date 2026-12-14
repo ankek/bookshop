@@ -1,0 +1,14 @@
+{
+  "outcomes": {
+    "APPLIED": 1,
+    "FAILED": 0,
+    "NO_MATCH": 0,
+    "PENDING": 0,
+    "PROPOSED": 0,
+    "PROVIDER_UNAVAILABLE": 0,
+    "SKIPPED_LOCKED": 0,
+    "UNCHANGED": 0
+  },
+  "taskId": "golden-refresh",
+  "total": 1
+}

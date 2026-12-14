@@ -1,0 +1,43 @@
+200 OK
+Content-Type: application/atom+xml;profile=opds-catalog;kind=acquisition; charset=utf-8
+
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>urn:bookshop:feed:authors:2</id>
+  <title>Frank Herbert</title>
+  <updated>&lt;updated&gt;</updated>
+  <author>
+    <name>BookShop</name>
+  </author>
+  <link rel="self" href="/opds/authors/2" type="application/atom+xml;profile=opds-catalog;kind=acquisition"></link>
+  <link rel="start" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <link rel="up" href="/opds" type="application/atom+xml;profile=opds-catalog;kind=navigation"></link>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <entry>
+    <id>urn:bookshop:book:2</id>
+    <title>Dune</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Frank Herbert</name>
+    </author>
+    <dc:language>en</dc:language>
+    <summary type="text">Dune Chronicles #1.</summary>
+    <link rel="http://opds-spec.org/image" href="/opds/books/2/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/2/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/2/files/2/download" type="application/epub+zip" title="EPUB" length="1044"></link>
+  </entry>
+  <entry>
+    <id>urn:bookshop:book:3</id>
+    <title>Dune Messiah</title>
+    <updated>&lt;updated&gt;</updated>
+    <author>
+      <name>Frank Herbert</name>
+    </author>
+    <dc:language>en</dc:language>
+    <summary type="text">Dune Chronicles #2.</summary>
+    <link rel="http://opds-spec.org/image" href="/opds/books/3/cover?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/image/thumbnail" href="/opds/books/3/thumbnail?v=<cover-version>" type="image/jpeg"></link>
+    <link rel="http://opds-spec.org/acquisition" href="/opds/books/3/files/3/download" type="application/epub+zip" title="EPUB" length="1049"></link>
+  </entry>
+</feed>

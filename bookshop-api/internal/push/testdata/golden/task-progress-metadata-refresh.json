@@ -1,0 +1,17 @@
+{
+  "payload": {
+    "error": null,
+    "finishedAt": null,
+    "id": "task-2",
+    "libraryId": 1,
+    "progress": {
+      "currentFile": "",
+      "processed": 1,
+      "total": 3
+    },
+    "startedAt": "2026-01-02T03:04:05Z",
+    "status": "RUNNING",
+    "type": "METADATA_REFRESH"
+  },
+  "topic": "/queue/task-progress"
+}

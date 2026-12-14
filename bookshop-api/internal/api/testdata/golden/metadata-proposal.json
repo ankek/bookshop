@@ -1,0 +1,20 @@
+{
+  "bookId": 1,
+  "coverUrl": null,
+  "createdAt": "<createdAt>",
+  "expiresAt": "<expiresAt>",
+  "externalId": "OL1M",
+  "fields": [
+    {
+      "current": null,
+      "currentSource": null,
+      "field": "publisher",
+      "proposed": "Alpha House"
+    }
+  ],
+  "id": 1,
+  "matchScore": 90,
+  "provider": "openlibrary",
+  "taskId": null,
+  "title": "Refresh One"
+}

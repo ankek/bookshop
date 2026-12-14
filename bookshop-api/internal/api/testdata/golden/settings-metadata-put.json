@@ -1,0 +1,93 @@
+{
+  "appName": "BookShop",
+  "audit": {
+    "retentionDays": 365
+  },
+  "defaultPageSize": 20,
+  "jobs": {
+    "deletedBooksCleanup": {
+      "enabled": false,
+      "retentionDays": 30
+    },
+    "libraryRescan": {
+      "enabled": false,
+      "intervalHours": 24
+    }
+  },
+  "metadata": {
+    "autoApplyThreshold": 90,
+    "autoEnrichNewBooks": true,
+    "defaultReplaceMode": "OVERWRITE",
+    "fieldPriority": {
+      "authors": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "categories": [
+        "googlebooks",
+        "openlibrary"
+      ],
+      "cover": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "description": [
+        "googlebooks",
+        "openlibrary"
+      ],
+      "isbn": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "language": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "pageCount": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "publishedDate": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "publisher": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "series": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "subtitle": [
+        "openlibrary",
+        "googlebooks"
+      ],
+      "tags": [],
+      "title": [
+        "googlebooks",
+        "openlibrary"
+      ]
+    },
+    "providers": [
+      {
+        "apiKeySet": false,
+        "enabled": true,
+        "id": "openlibrary",
+        "rateLimitPerSec": 1
+      },
+      {
+        "apiKeySet": true,
+        "enabled": true,
+        "id": "googlebooks",
+        "rateLimitPerSec": 4
+      }
+    ]
+  },
+  "runtime": {
+    "importRoot": "<importRoot>",
+    "libraryRoot": "<libraryRoot>",
+    "readOnlyStorage": false,
+    "version": "<version>"
+  }
+}

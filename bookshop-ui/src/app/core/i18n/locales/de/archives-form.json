@@ -1,0 +1,15 @@
+{
+  "archives.form.toggle": "ZIP-Archive scannen",
+  "archives.form.help.kept": "Bücher in .zip-Dateien werden in Ihrer Bibliothek aufgeführt und bei Bedarf gestreamt.",
+  "archives.form.help.never": "Es wird nie etwas auf die Festplatte entpackt, und Ihre Archive werden nie verändert oder gelöscht.",
+  "archives.form.help.bookPerFolder": "Bei der Organisation „ein Buch pro Ordner“ zählt ein ZIP-Archiv als einzelner Ordnereintrag, sein Inhalt wird also nicht nach Ordnern in einzelne Bücher aufgeteilt.",
+  "archives.form.confirm.title": "Scannen von ZIP-Archiven beenden?",
+  "archives.form.confirm.bodyCount": "In dieser Bibliothek gibt es {count} Archive. Ihre Bücher werden beim nächsten Scan aus der Bibliothek ausgeblendet.",
+  "archives.form.confirm.bodyGeneric": "Bücher in ZIP-Archiven werden beim nächsten Scan aus der Bibliothek ausgeblendet.",
+  "archives.form.confirm.accept": "Archive nicht mehr scannen",
+  "archives.form.confirm.cancel": "Archive weiter scannen",
+  "archives.form.saved": "Gespeichert. Die Archiv-Einstellung gilt ab dem nächsten Scan.",
+  "archives.form.scanNow": "Jetzt scannen",
+  "archives.form.done": "Fertig",
+  "archives.form.scanStarted": "Scan gestartet."
+}

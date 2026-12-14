@@ -1,0 +1,6 @@
+{
+  "payload": {
+    "code": "BAD_FRAME"
+  },
+  "topic": "/control/error"
+}

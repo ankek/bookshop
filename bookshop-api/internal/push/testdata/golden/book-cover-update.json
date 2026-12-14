@@ -1,0 +1,7 @@
+{
+  "payload": {
+    "bookId": 7,
+    "coverUpdatedAt": "2026-01-02T03:04:05.678Z"
+  },
+  "topic": "/queue/book-cover-update"
+}

@@ -1,0 +1,8 @@
+{
+  "code": "PROPOSAL_NOT_FOUND",
+  "details": null,
+  "message": "No such proposal",
+  "path": "/api/v1/metadata/proposals/987654",
+  "status": 404,
+  "timestamp": "<timestamp>"
+}

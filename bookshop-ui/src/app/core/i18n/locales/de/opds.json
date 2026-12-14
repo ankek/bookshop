@@ -1,0 +1,9 @@
+{
+  "opds.title": "OPDS-Katalog",
+  "opds.url.label": "Katalog-URL",
+  "opds.url.copy": "Kopieren",
+  "opds.url.copy.aria": "Katalog-URL kopieren",
+  "opds.url.copied": "Katalog-URL kopiert.",
+  "opds.url.copyFailed": "Kopieren nicht möglich. Die URL ist markiert, kopieren Sie sie manuell.",
+  "opds.login.hint": "Verwenden Sie Ihren BookShop-Benutzernamen und Ihr Passwort in Ihrer Lese-App."
+}

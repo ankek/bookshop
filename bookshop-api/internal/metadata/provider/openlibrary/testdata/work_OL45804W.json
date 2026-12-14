@@ -1,0 +1,17 @@
+{
+  "title": "Fantastic Mr Fox",
+  "key": "/works/OL45804W",
+  "authors": [{"author": {"key": "/authors/OL34184A"}, "type": {"key": "/type/author_role"}}],
+  "type": {"key": "/type/work"},
+  "description": "The main character of Fantastic Mr. Fox is an extremely clever anthropomorphized fox named Mr. Fox. He lives with his wife and four little foxes.\r\n\r\nFinally tired of being constantly outwitted by Mr. Fox, the farmers attempt to capture and kill him.",
+  "covers": [6498519, 8904777, -1],
+  "subject_places": ["English countryside"],
+  "subjects": [
+    "Animals", "Hunger", "Open Library Staff Picks", "Juvenile fiction", "Children's stories, English",
+    "Foxes", "Fiction", "Zorros", "Ficción juvenil", "Tunnels", "Interviews", "Farmers",
+    "Children's stories", "Rats", "fiction", "Badgers"
+  ],
+  "first_publish_date": "1970",
+  "latest_revision": 120,
+  "revision": 120
+}

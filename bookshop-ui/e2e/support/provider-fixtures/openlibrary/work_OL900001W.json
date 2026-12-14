@@ -1,0 +1,8 @@
+{
+  "key": "/works/OL900001W",
+  "type": {"key": "/type/work"},
+  "title": "Test Comic One",
+  "description": "Open Library fixture description for Test Comic One.",
+  "subjects": ["Comics"],
+  "authors": [{"author": {"key": "/authors/OL900001A"}, "type": {"key": "/type/author_role"}}]
+}

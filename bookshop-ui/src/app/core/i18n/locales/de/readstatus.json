@@ -1,0 +1,9 @@
+{
+  "readstatus.group": "Lesestatus",
+  "readstatus.UNREAD": "Ungelesen",
+  "readstatus.READING": "Wird gelesen",
+  "readstatus.READ": "Gelesen",
+  "readstatus.announce.UNREAD": "Als ungelesen markiert",
+  "readstatus.announce.READING": "Als „Wird gelesen“ markiert",
+  "readstatus.announce.READ": "Als gelesen markiert"
+}

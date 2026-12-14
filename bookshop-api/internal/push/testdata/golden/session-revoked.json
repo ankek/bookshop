@@ -1,0 +1,6 @@
+{
+  "payload": {
+    "reason": "PASSWORD_RESET"
+  },
+  "topic": "/queue/session-revoked"
+}

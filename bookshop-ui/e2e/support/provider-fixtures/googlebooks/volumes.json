@@ -1,0 +1,23 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "tcoStubVol01",
+      "volumeInfo": {
+        "title": "Test Comic One",
+        "authors": ["Fixture Author"],
+        "publisher": "Stub Books",
+        "publishedDate": "2011-05-01",
+        "description": "Google Books fixture description for Test Comic One.",
+        "industryIdentifiers": [
+          {"type": "ISBN_13", "identifier": "9780306406157"},
+          {"type": "ISBN_10", "identifier": "0306406152"}
+        ],
+        "pageCount": 64,
+        "language": "en"
+      }
+    }
+  ]
+}

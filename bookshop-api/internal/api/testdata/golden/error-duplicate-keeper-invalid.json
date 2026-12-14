@@ -1,0 +1,8 @@
+{
+  "code": "DUPLICATE_KEEPER_INVALID",
+  "details": null,
+  "message": "The chosen keeper cannot keep these books",
+  "path": "/api/v1/libraries/1/duplicates/hide",
+  "status": 422,
+  "timestamp": "<timestamp>"
+}
